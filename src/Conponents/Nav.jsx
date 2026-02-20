@@ -2,17 +2,18 @@ import React from "react";
 import { navbarMenuData } from "../Mockdata/NavData";
 import { IoMenu,IoSearch  } from "react-icons/io5";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 
 
 const Nav = ()=>{
-
     const [open, setOpen] = useState(false)
 
     const handleClick =()=>{
         setOpen((!open))
         
     }
+
     return(
         <header className="bg-white w-full flex items-center justify-between px-8 py-6">
                 <div className="flex items-center justify-center gap-1 text-2xl">
@@ -26,7 +27,7 @@ const Nav = ()=>{
                                 navbarMenuData.map(item=>{
                                 return(
                                     <li id={item.id} className="hover:text-red-500">
-                                        <a className="hover:" href={item.src}>{item.name}</a>
+                                        <Link className="" to={item.src}>{item.name}</Link>
                                     </li>
                                 )
                                 })
@@ -52,7 +53,7 @@ const Nav = ()=>{
                                 navbarMenuData.map(item=>{
                                 return(
                                     <li id={item.id} className="w-full text-center hover:text-sky-500 py-3">
-                                        <a className="hover:" href={item.src}>{item.name}</a>
+                                        <Link onClick={handleClick} className="hover:" to={item.src}>{item.name}</Link>
                                     </li>
                                 )
                                 })

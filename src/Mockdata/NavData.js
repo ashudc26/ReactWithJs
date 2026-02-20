@@ -7,14 +7,14 @@ export const navbarMenuData = [
     },{
         id:2,
         name:"About",
-        src:'#'
+        src:'/about'
     },{
         id:3,
         name:"Projects",
-        src:'#'
+        src:'/projects'
     },{
         id:4,
         name:"Contact",
-        src:'#'
+        src:'/contact'
     }
 ]
